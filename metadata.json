@@ -1,0 +1,6 @@
+{
+  "name": "Worldchain Raffle",
+  "description": "Exchange WLD for raffle tickets with Proof of Humanity verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
